@@ -92,6 +92,37 @@ Les endpoints REST peuvent être testés via :
 - Navigateur web
 
 ---
+<h2 style="color: #800020;">Travail à faire</h2>
+
+<div style="color: #C65D00;">
+
+À partir du projet fourni et en s'appuyant sur les classes
+`PatientService` et `PatientController` :
+
+1. **Finaliser la couche Service :**
+   - Compléter et finaliser `RendezVousService`.
+   - Implémenter ou compléter `MedecinService` et
+     `ConsultationService`.
+   - Mettre en place les règles métier et les validations
+     nécessaires.
+
+2. **Finaliser la couche Controller :**
+   - Implémenter ou compléter `RendezVousController`,
+     `ConsultationController` et `MedecinController`.
+   - Exposer les endpoints REST correspondant aux
+     fonctionnalités demandées.
+
+3. **Tester et valider l'application :**
+   - Tester les endpoints REST avec Bruno ou Postman.
+   - Vérifier les données enregistrées dans la base H2.
+   - Vérifier la gestion des erreurs et des cas invalides.
+
+4. **Documenter les endpoints REST et publier le projet
+   finalisé sur GitHub.**
+   
+ </div>
+
+---
 
 ## Livrables
 
